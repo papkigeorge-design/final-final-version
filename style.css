@@ -1,0 +1,362 @@
+@font-face {
+    font-family: montserrat;
+    src: url(./font/Montserrat-VariableFont_wght.ttf);
+
+}
+.container{
+    width: 100%;
+    height: 80px;
+    border: none;
+    display: block;
+    overflow: hidden;
+    position: fixed;
+    z-index: 1;
+}
+.super-box{
+    width: 100%;
+    height: 100%;
+}
+.header-iframe{
+    width: 100%;
+    height: 100%;
+}
+.upper-background{
+    display: flex;
+    width: 100%;
+    height: 100vh; 
+    z-index: -1;
+    position: fixed;
+    min-width: 0;
+    object-fit: cover;
+}
+.first-block{
+    display: flex;
+    flex-flow: wrap;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    align-items: flex-start;
+    justify-content: center;
+}
+.SUCCESS{
+    display: flex;
+    position: absolute;
+    flex-flow: column wrap;
+    align-items: center;
+    width: 100%;
+    max-width: 720px;
+    min-width: 250px;
+    height: auto;
+    padding: 0 3%;
+    margin-left: clamp(0, -150px, -200px);
+    margin-top: clamp(90px, 14vh, 140px);
+    gap: clamp(14px, 2.5vh, 27px);
+}
+.upper-text1{
+    display: block;
+    flex-shrink: 1;
+    font-size: clamp(11px, 2.4vw, 18px);
+    font-family: montserrat;
+    font-weight: 600;
+    letter-spacing: clamp(1px, 0.3vw, 3px);
+    min-width: 0;
+}
+.upper-text2{
+    font-family: montserrat;
+    font-size: clamp(38px, 10vw, 145px);
+    font-weight: 800;
+    letter-spacing: clamp(2px, 0.6vw, 10px);
+}
+.upper-text3{
+    font-family: montserrat;
+    font-size: clamp(13px, 1.6vw, 20px);
+    word-spacing: 4px;
+    letter-spacing: clamp(1px, 0.2vw, 2px);
+}
+.upper-btn{
+    display: flex;
+    padding: 10px 24px;
+    font-family: montserrat;
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+    background-color: black;
+    border-radius: 0%;
+    border: 2px solid black;
+}
+ a{
+    text-decoration: none;
+    color: white;
+}
+.upper-btn:hover{
+    transition: 1s;
+    background-color: white;
+    color: black;
+}
+.mid-block{
+    margin-top: -100px;
+    background-color: white;
+
+
+    display: flex;
+}
+.sub-block1{
+    display: flex;
+    width: 50%;
+    min-height: 716px;
+    flex-flow: column;
+    align-items: flex-start;
+    padding-top: 69px;
+    padding-left: 24%;
+}
+.sub-block2{
+    width: 50%;
+}
+.sub-block2 img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 0%;
+}
+hr{
+    width: 40px;
+    height: 2px;
+    border: none;
+    margin: 0;
+    background-color: black;
+}
+.section-title{
+    font-family: montserrat;
+    font-size: clamp(26px, 5vw, 52px);
+    font-weight: 900;
+    letter-spacing: clamp(2px, 0.4vw, 5px);
+    line-height: clamp(28px, 5vw, 51px);
+    text-transform: uppercase;
+    color: black;
+}
+.mid-text1{
+    margin-top: 33px;
+}
+.mid-text2{
+    width: 80%;
+    margin-top: 70px;
+}
+.mid-text3{
+    width: 80%;
+    margin-top: 35px;
+}
+.mid-text2 p, .mid-text3 p{
+    font-family: montserrat;
+    font-size: 14px;
+    line-height: 26px;
+    color: black;
+}
+.double-btns{
+    display: flex;
+    flex-flow: row wrap;
+    gap: 13px;
+    margin-top: 65px;
+    padding-bottom: 40px;
+}
+.btn{
+    display: block;
+    padding: 10px 24px;
+    font-family: montserrat;
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+    background-color: black;
+    border: 2px solid black;
+    border-radius: 0%;
+    cursor: pointer;
+}
+.btn:hover{
+    transition: 1s;
+    background-color: white;
+    color: black;
+}
+.btn-outline{
+    background-color: white;
+    color: black;
+}
+.btn-outline:hover{
+    background-color: black;
+    color: white;
+}
+.services{
+    width: 100%;
+    min-height: 880px;
+    padding-top: 60px;
+    padding-bottom: 80px;
+    background-image: url(./image/background_lower.jpg);
+    background-size: cover;
+    background-position: 50% 50%;
+    background-attachment: fixed;
+}
+.services hr{
+    margin-left: 24%;
+}
+.services .section-title{
+    margin-top: 45px;
+    margin-left: 24%;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    width: 52%;
+    margin-top: 42px;
+    margin-left: 24%;
+}
+.card{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    width: 31%;
+    min-height: 401px;
+    padding: 28px clamp(14px, 1.4vw, 26px) 30px clamp(14px, 1.4vw, 26px);
+    border: 6px solid black;
+    text-align: center;
+}
+.card h3{
+    font-family: montserrat;
+    font-size: clamp(15px, 1.4vw, 20px);
+    font-weight: 800;
+    letter-spacing: clamp(2px, 0.25vw, 4px);
+    line-height: 26px;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    text-transform: uppercase;
+    color: black;
+}
+.card p{
+    margin-top: 12px;
+    font-family: montserrat;
+    font-size: 14px;
+    line-height: 23px;
+    color: black;
+}
+.card hr{
+    width: 100%;
+    margin-top: 24px;
+    margin-left: 0;
+}
+.card-info{
+    display: flex;
+    flex-flow: column;
+    gap: 8px;
+    margin-top: 28px;
+    margin-bottom: 24px;
+    font-family: montserrat;
+    font-size: 14px;
+    line-height: 22px;
+    color: black;
+}
+.card .btn{
+    margin-top: auto;
+}
+.more-btn{
+    margin: 90px auto 0 auto;
+    padding: 12px 45px;
+}
+.footer-container{
+    width: 100%;
+    height: 540px;
+    background-color: rgb(87, 187, 191);
+}
+.footer-iframe{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.talk-box{
+    height: 56px;
+    width: clamp(150px, 20vw, 200px);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: fixed;
+    bottom: 0px;
+    right: clamp(10px, 3vw, 50px);
+    background-color: black;
+}
+.talkie{
+    color: white;
+    font-family: montserrat;
+    font-size: clamp(14px, 1.4vw, 18px);
+}
+
+@media (max-width: 1700px){
+    .services hr{
+        margin-left: 10%;
+    }
+    .services .section-title{
+        margin-left: 10%;
+    }
+    .cards{
+        width: 80%;
+        margin-left: 10%;
+    }
+}
+@media (max-width: 1400px){
+    .sub-block1{
+        padding-left: 10%;
+        padding-right: 4%;
+    }
+    .mid-text2, .mid-text3{
+        width: 100%;
+    }
+}
+@media (max-width: 900px){
+    .mid-block{
+        flex-flow: column;
+    }
+    .sub-block1{
+        width: 100%;
+        min-height: 0;
+        padding: 60px 8% 20px 8%;
+    }
+    .sub-block2{
+        width: 100%;
+        height: clamp(280px, 80vw, 560px);
+    }
+    .services{
+        min-height: 0;
+        padding-bottom: 70px;
+        background-attachment: scroll;
+    }
+    .services hr{
+        margin-left: 8%;
+    }
+    .services .section-title{
+        margin-left: 8%;
+    }
+    .cards{
+        flex-flow: column;
+        align-items: center;
+        gap: 30px;
+        width: 84%;
+        max-width: 520px;
+        margin-left: 8%;
+        margin-right: auto;
+    }
+    .card{
+        width: 100%;
+        min-height: 360px;
+    }
+    .more-btn{
+        margin-top: 50px;
+    }
+}
+@media (max-width: 700px){
+    .footer-container{
+        height: 1100px;
+    }
+}
+@media (max-width: 500px){
+    .footer-container{
+        height: 1200px;
+    }
+}

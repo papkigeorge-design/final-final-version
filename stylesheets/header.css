@@ -1,0 +1,125 @@
+@font-face {
+    font-family: montserrat;
+    src: url(../font/Montserrat-VariableFont_wght.ttf);
+}
+body{
+    font-family: montserrat;
+    width: 100%;
+    height: auto;
+    background-color: white;
+    position: fixed
+}
+a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+nav{
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+    height: 93px;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    position: fixed;
+}
+.name{
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.sub-name{
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    word-spacing: 3px;
+    padding-top: 10px;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    font-size: 14px;
+}
+.element1{
+    display: flex;
+    width: auto;
+    height: auto;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+}
+.element2{
+    gap: 50px;
+}
+button{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    border: 0px;
+    white-space: nowrap;
+    padding: 5px;
+    background-color: inherit;
+    cursor: pointer;
+    font-size: 15px;
+}
+.log-in{
+    color: teal;
+}
+
+/* ---------- burger menu ---------- */
+.burger{
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+}
+.burger span{
+    display: block;
+    width: 26px;
+    height: 3px;
+    background-color: teal;
+    border-radius: 2px;
+}
+.menu{
+    display: contents;
+}
+
+@media (max-width: 1000px){
+    nav{
+        height: 80px;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        padding: 0 20px;
+        gap: 0;
+    }
+    .burger{
+        display: flex;
+    }
+    .menu{
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0 25px;
+        background-color: white;
+        border-top: 1px solid #ddd;
+    }
+    .menu.open{
+        display: flex;
+    }
+    ul{
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        font-size: 16px;
+    }
+}
