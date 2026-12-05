@@ -126,7 +126,7 @@ hr{
     margin: 0;
     background-color: black;
 }
-.section-title{
+.type{
     font-family: montserrat;
     font-size: clamp(26px, 5vw, 52px);
     font-weight: 900;
@@ -134,6 +134,19 @@ hr{
     line-height: clamp(28px, 5vw, 51px);
     text-transform: uppercase;
     color: black;
+    width: 260px;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 2px solid black;
+    animation: typing 3s steps(8) forwards,
+    blink 0,7s step-end infinite;
+}
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%;}
+}
+@keyframes blink {
+    50% { border-color: transparent;}
 }
 .mid-text1{
     margin-top: 33px;
@@ -281,6 +294,12 @@ hr{
     bottom: 0px;
     right: clamp(10px, 3vw, 50px);
     background-color: black;
+}
+.talka{
+    width: auto;
+    height: auto;
+    display: flex;
+
 }
 .talkie{
     color: white;

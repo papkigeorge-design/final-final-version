@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUCCESS COACH - Sign Up</title>
+    <link rel="stylesheet" href="../stylesheets/reset.css">
+    <link rel="stylesheet" href="../stylesheets/register.css">
+</head>
+<body>
+    <div>
+        <iframe class="container" src="./header.html" title="Site navigation"></iframe>
+    </div>
+
+    <main>
+        <section class="signup">
+            <form class="signup-card"method="post">
+                <h2>Get Going On</h2>
+                <p class="lead">Join us on the path of success</p>
+
+                <div class="field">
+                    <label for="fullname">Full Name</label>
+                    <input id="fullname" name="fullname" type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email Address</label>
+                    <input id="email" name="email" type="email" placeholder="Enter your email here" required>
+                </div>
+
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" placeholder="Enter your password" required>
+                </div>
+
+                <fieldset class="field gender">
+                    <legend>Gender</legend>
+                    <label><input type="radio" name="gender" value="male" required> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                    <label><input type="radio" name="gender" value="other"> Other</label>
+                </fieldset>
+
+                <button class="signup-btn" type="submit" >Sign Up</button>
+            </form>
+        </section>
+
+        <section class="read-more">
+            <h2>Want to read more about me?</h2>
+            <a class="read-more-btn" href="./about.html">About Me</a>
+        </section>
+    </main>
+
+    <div class="footer-container">
+        <iframe class="footer-iframe" src="./footer.html" title="Contact"></iframe>
+    </div>
+</body>
+</html>

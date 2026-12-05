@@ -1,0 +1,167 @@
+@font-face {
+    font-family: montserrat;
+    src: url(../font/Montserrat-VariableFont_wght.ttf);
+}
+body{
+    width: 100%;
+    font-family: montserrat;
+    color: black;
+}
+.container{
+    width: 100%;
+    height: 80px;
+    border: none;
+    display: block;
+    overflow: hidden;
+    position: fixed;
+    z-index: 1;
+}
+.signup{
+    min-height: 100vh;
+    width: 100%;
+    padding: 120px 20px 60px;
+    background-image: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url(../image/5cb24728abef45dabebe7edc1d97ddd2.avif);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.signup-card{
+    width: 100%;
+    max-width: 460px;
+    padding: 40px 36px;
+    background-color: rgba(255,255,255,0.92);
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+.signup-card h2{
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 1px;
+}
+.lead{
+    margin: 10px 0 28px;
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+    border: none;
+}
+.field label, .field legend{
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="password"]{
+    width: 100%;
+    padding: 12px 14px;
+    font-family: montserrat;
+    font-size: 14px;
+    background-color: white;
+    border: 1px solid #999;
+    border-radius: 4px;
+    outline: none;
+}
+.field input:focus{
+    border-color: teal;
+    box-shadow: 0 0 0 3px rgba(0,128,128,0.2);
+}
+.gender{
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+}
+.gender legend{
+    width: 100%;
+    margin-bottom: 8px;
+}
+.gender label{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 400;
+    cursor: pointer;
+}
+.signup-btn{
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px;
+    font-family: montserrat;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: white;
+    background-color: black;
+    border: 2px solid black;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.signup-btn:hover{
+    background-color: white;
+    color: black;
+}
+
+.read-more{
+    width: 100%;
+    padding: 80px 20px;
+    background: linear-gradient(to bottom, cyan, navy);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+}
+.read-more h2{
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: white;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}
+.read-more-btn{
+    display: inline-block;
+    padding: 13px 34px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: navy;
+    background-color: white;
+    border: 2px solid white;
+    transition: 0.4s;
+}
+.read-more-btn:hover{
+    background-color: transparent;
+    color: white;
+}
+.footer-container{
+    width: 100%;
+    height: 540px;
+    background-color: rgb(87, 187, 191);
+    
+}
+.footer-iframe{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+@media (max-width: 700px){
+    .footer-container{
+        height: 1100px;
+    }
+}
+@media (max-width: 500px){
+    .footer-container{
+        height: 1200px;
+    }
+}

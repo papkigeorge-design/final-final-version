@@ -1,0 +1,62 @@
+@font-face {
+    font-family: montserrat;
+    src: url(../font/Montserrat-VariableFont_wght.ttf);
+}
+body{
+    width: 100%;
+    height: 90vh;
+    font-family: montserrat;
+    background-color: white;
+}
+.section1{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.div1{
+    padding: 12px;
+}
+h1{
+    font-family: montserrat;
+    font-weight: 700;
+    font-size: 21px;
+}
+.section2{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+ul{
+    list-style: none;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    gap: 30px;
+    width: 100vw;
+    height: 100%;
+}
+li{
+    width: 50%;
+    height: 30px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+li:hover{
+    scale: 1.1;
+    background-color: aliceblue;    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.supp{
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: center;
+}
