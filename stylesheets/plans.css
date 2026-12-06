@@ -65,8 +65,12 @@ body {
     flex-direction: column;
     border: 2px solid black;
     background: white;
+    transition: 0.5s;
 }
-
+.card:hover{
+    scale: 1.05;
+    box-shadow: 4px 6px 6px black;
+}
 .best-value {
     position: absolute;
     top: 0;
@@ -144,8 +148,12 @@ body {
     border: none;
     font-size: clamp(14px, 0.85vw, 16px);
     cursor: pointer;
+    transition: 0.5s;
 }
-
+.buy:hover{
+    scale: 1.05;
+    background-color: #4fb3bf;
+}
 .card-bottom ul {
     list-style: none;
 }
@@ -224,6 +232,10 @@ body {
     .valid {
         font-size: 13px;
     }
+    .buy:hover{
+    scale: 1.05;
+    background-color: #4fb3bf;
+}
 }
 
 @media (max-width: 500px) {
@@ -234,16 +246,40 @@ body {
     .plans-cards {
         width: 90%;
     }
+    .buy:hover{
+    scale: 1.05;
+    background-color: #4fb3bf;
+}
+.card:hover{
+    scale: 1.05;
+    box-shadow: 4px 6px 6px black;
+}
 }
 
 @media (max-width: 700px){
     .footish{
         height: 1100px;
     }
+    .buy:hover{
+    scale: 1.05;
+    background-color: #4fb3bf;
+}
+.card:hover{
+    scale: 1.05;
+    box-shadow: 4px 6px 6px black;
+}
 }
 
 @media (max-width: 500px){
     .footish{
         height: 1200px;
     }
+    .buy:hover{
+    scale: 1.05;
+    background-color: #4fb3bf;
+}
+.card:hover{
+    scale: 1.05;
+    box-shadow: 4px 6px 6px black;
+}
 }

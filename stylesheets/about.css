@@ -88,38 +88,6 @@ hr{
     line-height: 26px;
     color: black;
 }
-.double-btns{
-    display: flex;
-    flex-flow: row wrap;
-    gap: 13px;
-    margin-top: 65px;
-    padding-bottom: 40px;
-}
-.btn{
-    display: block;
-    padding: 10px 24px;
-    font-family: montserrat;
-    font-size: 14px;
-    font-weight: 500;
-    color: white;
-    background-color: black;
-    border: 2px solid black;
-    border-radius: 0%;
-    cursor: pointer;
-}
-.btn:hover{
-    transition: 1s;
-    background-color: white;
-    color: black;
-}
-.btn-outline{
-    background-color: white;
-    color: black;
-}
-.btn-outline:hover{
-    background-color: black;
-    color: white;
-}
 .foot{
     display: block;
     width: 100%;
